@@ -104,6 +104,8 @@ cargo clippy --all-targets
 ```
 
 The tests build `rustdoc_types` crates by hand, so they need no nightly.
+CI also runs the tool on this crate, with `rustdoc-markdown.toml`, which is what checks that the nightly and
+`rustdoc-types` agree.
 To change the nightly, change `NIGHTLY` in `src/lib.rs` and the `rustdoc-types` version in `Cargo.toml` together:
 [the `rustdoc-types` releases](https://github.com/rust-lang/rustdoc-types/blob/trunk/CHANGELOG.md) list the nightly
 each format version came from.

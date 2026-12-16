@@ -1,0 +1,9 @@
+# Documents this crate with itself, which CI does as an end to end test.
+out_dir = "target/api"
+
+[[crate]]
+name = "rustdoc-markdown"
+
+[[page]]
+intro = "Renders rustdoc JSON into markdown API reference pages."
+docs = true
